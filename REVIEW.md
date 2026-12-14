@@ -8,7 +8,7 @@ Suggested order: core → design → support → aliases (these only chain the c
 
 | Skill | Does | Upstream path | Decision | Notes |
 | --- | --- | --- | --- | --- |
-| `align` | Two-way context conversation before planning | `development/plan/align` | adapt | Keep the conversation, spec with numbered ACs, ADRs, glossary. Drop scripts. Also absorbs grilling / domain-modeling: the suite's only alignment skill |
+| `align` | Two-way context conversation before planning | `development/plan/align` | adapted | Keep the conversation, spec with numbered ACs, ADRs, glossary. Drop scripts. Also absorbs grilling / domain-modeling: the suite's only alignment skill |
 | `apirvwdm` | Align through monitor. Default when a request already exists | `development/chains/apirvwdm` | keep (last) | One chain skill; add after verify, deploy, monitor exist |
 | `implement` | Build the plan and open the PR | `development/build/implement` | adapt | Keep fresh-branch start, test-first loop, check-before-create. Drop parallel worktree slicing for now |
 | `plan-implement-review-watch` | Intended flow: plan, implement, review, watch | `development/chains/plan-implement-review-watch` | skip | Covered by the single chain |

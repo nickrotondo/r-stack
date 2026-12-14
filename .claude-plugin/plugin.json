@@ -11,7 +11,8 @@
     "skills"
   ],
   "skills": [
-    "./skills/setup"
+    "./skills/setup",
+    "./skills/plan/align"
   ],
   "repository": "https://github.com/nickrotondo/r-stack",
   "homepage": "https://github.com/nickrotondo/r-stack"
