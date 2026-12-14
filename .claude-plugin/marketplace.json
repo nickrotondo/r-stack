@@ -1,0 +1,15 @@
+{
+  "name": "r-stack",
+  "owner": {
+    "name": "Nick Rotondo"
+  },
+  "description": "Self-contained AI engineering skills: align, plan, implement, review, watch. Adapts to your issue tracker and code host.",
+  "plugins": [
+    {
+      "name": "r-stack",
+      "source": "./",
+      "description": "Self-contained AI engineering skills: align, plan, implement, review, watch. Adapts to your issue tracker and code host.",
+      "category": "engineering"
+    }
+  ]
+}

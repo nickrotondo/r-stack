@@ -1,0 +1,18 @@
+{
+  "name": "r-stack",
+  "version": "0.1.0",
+  "description": "Self-contained AI engineering skills: align, plan, implement, review, watch. Adapts to your issue tracker and code host.",
+  "author": {
+    "name": "Nick Rotondo"
+  },
+  "license": "MIT",
+  "keywords": [
+    "engineering",
+    "skills"
+  ],
+  "skills": [
+    "./skills/setup"
+  ],
+  "repository": "https://github.com/nickrotondo/r-stack",
+  "homepage": "https://github.com/nickrotondo/r-stack"
+}
